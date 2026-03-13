@@ -1,0 +1,77 @@
+{
+  "Color": {
+    "Background": {
+      "Space-0": { "value": "#030305", "type": "color" },
+      "Space-1": { "value": "#0c0b12", "type": "color" },
+      "Space-2": { "value": "#17131b", "type": "color" },
+      "Space-3": { "value": "#241520", "type": "color" }
+    },
+    "Palette": {
+      "NightBlack": { "value": "#09090b", "type": "color", "description": "夜幕黑" },
+      "MercuryGray": { "value": "#7c767d", "type": "color", "description": "水星灰" },
+      "SakuraPink": { "value": "#f4b8cd", "type": "color", "description": "樱花粉" },
+      "MistWhite": { "value": "#fff2f6", "type": "color", "description": "花雾白" },
+      "SunsetApricot": { "value": "#ffd8ba", "type": "color", "description": "晚霞杏" }
+    },
+    "Mercury": {
+      "1": { "value": "#b8b0b7", "type": "color" },
+      "2": { "value": "#706970", "type": "color" },
+      "3": { "value": "#3a373d", "type": "color" }
+    },
+    "Petal": {
+      "1": { "value": "#fff5f8", "type": "color" },
+      "2": { "value": "#ffd7e5", "type": "color" },
+      "3": { "value": "#f3b7cc", "type": "color" }
+    },
+    "Accent": {
+      "Sunset": { "value": "#ffd9ba", "type": "color" },
+      "Lavender": { "value": "#d8d0f1", "type": "color" },
+      "Ink": { "value": "#f7f2f7", "type": "color" }
+    }
+  },
+  "Typography": {
+    "FontFamily": {
+      "Display": { "value": "Georgia, Cambria, 'Times New Roman', serif", "type": "fontFamilies" },
+      "Sans": { "value": "Inter, ui-sans-serif, system-ui, sans-serif", "type": "fontFamilies" }
+    },
+    "FontSize": {
+      "10": { "value": "10px", "type": "fontSizes" },
+      "11": { "value": "11px", "type": "fontSizes" },
+      "12": { "value": "12px", "type": "fontSizes" },
+      "13": { "value": "13px", "type": "fontSizes" },
+      "14": { "value": "14px", "type": "fontSizes" },
+      "16": { "value": "16px", "type": "fontSizes" },
+      "18": { "value": "18px", "type": "fontSizes" },
+      "20": { "value": "20px", "type": "fontSizes" },
+      "24": { "value": "24px", "type": "fontSizes" },
+      "30": { "value": "30px", "type": "fontSizes" }
+    },
+    "LetterSpacing": {
+      "widest": { "value": "0.22em", "type": "letterSpacing" }
+    }
+  },
+  "BorderRadius": {
+    "16": { "value": "16px", "type": "borderRadius" },
+    "18": { "value": "18px", "type": "borderRadius" },
+    "20": { "value": "20px", "type": "borderRadius" },
+    "24": { "value": "24px", "type": "borderRadius" },
+    "26": { "value": "26px", "type": "borderRadius" },
+    "28": { "value": "28px", "type": "borderRadius" },
+    "32": { "value": "32px", "type": "borderRadius" },
+    "full": { "value": "9999px", "type": "borderRadius" }
+  },
+  "BoxShadow": {
+    "phone": { 
+      "value": "0 30px 100px rgba(0,0,0,.48), 0 8px 30px rgba(0,0,0,.3)", 
+      "type": "boxShadow" 
+    },
+    "glow": { 
+      "value": "0 0 0 1px rgba(255,255,255,0.05), 0 20px 60px rgba(7,5,12,0.4)", 
+      "type": "boxShadow" 
+    },
+    "bloom": { 
+      "value": "0 16px 50px rgba(255,182,205,.15)", 
+      "type": "boxShadow" 
+    }
+  }
+}
